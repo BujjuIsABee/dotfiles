@@ -1,9 +1,9 @@
-# Show fastfetch
+set fish_greeting
 if status is-interactive
     fastfetch
 end
 
-# Yazi shell wrapper
+# Yazi
 function y
     set tmp (mktemp -t "yazi-cwd.XXXXXX")
     command yazi $argv --cwd-file="$tmp"
@@ -19,8 +19,5 @@ function fish_user_key_bindings
     bind --mode insert \cy accept-autosuggestion
 end
 
-# Starship prompt
+# Prompt
 starship init fish | source
-
-# Disable greeting
-set fish_greeting
