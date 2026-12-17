@@ -1,0 +1,25 @@
+[mgr]
+show_hidden = true
+
+[preview]
+wrap = "yes"
+
+[opener]
+swayimg = [
+    { run = "swayimg %s" }
+]
+mpv = [
+    { run = "mpv %s" }
+]
+
+[open]
+prepend_rules = [
+    # Image
+    { mime = "image/*", use = "swayimg" },
+    # Video
+    { mime = "video/*", use = "mpv" },
+    # Audio
+    { mime = "audio/*", use = "mpv" },
+    # Folder
+    { url = "*/", use = [] },
+]

@@ -1,0 +1,5 @@
+clipboard-read = allow
+config-file = keybinds.ghostty
+background-opacity = 0.75
+custom-shader = shaders/cursor_warp.glsl
+theme = noctalia
