@@ -53,7 +53,7 @@
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "rustaceanvim": {
-      "rev": "c4a71006464f3a0256194af5b9be449cf93c9498",
+      "rev": "e0eaaf0000fb9066643caa090435eaa3326009c1",
       "src": "https://github.com/mrcjkb/rustaceanvim"
     },
     "snacks.nvim": {
