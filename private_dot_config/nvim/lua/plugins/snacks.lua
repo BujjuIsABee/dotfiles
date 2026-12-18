@@ -11,17 +11,14 @@ require("snacks").setup {
         preset = {
             pick = nil,
             keys = {
+                -- stylua: ignore start
                 { icon = " ", key = "f", desc = "Find File", action = ':lua Snacks.dashboard.pick("files")' },
                 { icon = " ", key = "n", desc = "New File", action = ":ene | startinsert" },
                 { icon = " ", key = "g", desc = "Find Text", action = ':lua Snacks.dashboard.pick("live_grep")' },
                 { icon = " ", key = "r", desc = "Recent Files", action = ':lua Snacks.dashboard.pick("oldfiles")' },
-                {
-                    icon = " ",
-                    key = "c",
-                    desc = "Config",
-                    action = ':lua Snacks.dashboard.pick("files", {cwd = vim.fn.stdpath("config")})',
-                },
+                { icon = " ", key = "c", desc = "Config", action = ':lua Snacks.dashboard.pick("files", {cwd = vim.fn.stdpath("config")})' },
                 { icon = " ", key = "q", desc = "Quit", action = ":qa" },
+                -- stylua: ignore end
             },
             header = [[
 ███╗   ██╗███████╗ ██████╗ ██╗   ██╗██╗███╗   ███╗
@@ -84,55 +81,25 @@ require("snacks").setup {
     terminal = {},
 }
 
-vim.keymap.set("n", "<leader>e", function()
-    Snacks.explorer.open()
-end, { desc = "Toggle explorer" })
-vim.keymap.set("n", "<leader>t", function()
-    Snacks.terminal.toggle()
-end, { desc = "Toggle terminal" })
-vim.keymap.set("n", "<leader>x", function()
-    Snacks.bufdelete()
-end, { desc = "Close buffer" })
-vim.keymap.set("n", "<leader>ff", function()
-    Snacks.picker.files()
-end, { desc = "Find files" })
-vim.keymap.set("n", "<leader>fg", function()
-    Snacks.picker.grep()
-end, { desc = "Grep files" })
-vim.keymap.set("n", "<leader>fb", function()
-    Snacks.picker.buffers()
-end, { desc = "Find buffers" })
-vim.keymap.set("n", "<leader>fd", function()
-    Snacks.picker.diagnostics()
-end, { desc = "Find diagnostics" })
-vim.keymap.set("n", "<leader>gs", function()
-    Snacks.picker.git_status()
-end, { desc = "Git status" })
-vim.keymap.set("n", "<leader>gd", function()
-    Snacks.picker.git_diff()
-end, { desc = "Git diff" })
-vim.keymap.set("n", "<leader>gl", function()
-    Snacks.picker.git_log()
-end, { desc = "Git log" })
-vim.keymap.set("n", "<leader>gg", function()
-    Snacks.lazygit()
-end, { desc = "Lazygit" })
-vim.keymap.set("n", "gd", function()
-    Snacks.picker.lsp_definitions()
-end, { desc = "LSP definitions" })
-vim.keymap.set("n", "gD", function()
-    Snacks.picker.lsp_declarations()
-end, { desc = "LSP declarations" })
-vim.keymap.set("n", "gr", function()
-    Snacks.picker.lsp_references()
-end, { desc = "LSP references" })
-vim.keymap.set("n", "gi", function()
-    Snacks.picker.lsp_implementations()
-end, { desc = "LSP implementations" })
-vim.keymap.set("n", "gs", function()
-    Snacks.picker.lsp_symbols()
-end, { desc = "LSP symbols" })
+-- stylua: ignore start
+vim.keymap.set("n", "<leader>e", function() Snacks.explorer.open() end, { desc = "Toggle explorer" })
+vim.keymap.set("n", "<leader>t", function() Snacks.terminal.toggle() end, { desc = "Toggle terminal" })
+vim.keymap.set("n", "<leader>x", function() Snacks.bufdelete() end, { desc = "Close buffer" })
+vim.keymap.set("n", "<leader>ff", function() Snacks.picker.files() end, { desc = "Find files" })
+vim.keymap.set("n", "<leader>fg", function() Snacks.picker.grep() end, { desc = "Grep files" })
+vim.keymap.set("n", "<leader>fb", function() Snacks.picker.buffers() end, { desc = "Find buffers" })
+vim.keymap.set("n", "<leader>fd", function() Snacks.picker.diagnostics() end, { desc = "Find diagnostics" })
+vim.keymap.set("n", "<leader>gs", function() Snacks.picker.git_status() end, { desc = "Git status" })
+vim.keymap.set("n", "<leader>gd", function() Snacks.picker.git_diff() end, { desc = "Git diff" })
+vim.keymap.set("n", "<leader>gl", function() Snacks.picker.git_log() end, { desc = "Git log" })
+vim.keymap.set("n", "<leader>gg", function() Snacks.lazygit() end, { desc = "Lazygit" })
+vim.keymap.set("n", "gd", function() Snacks.picker.lsp_definitions() end, { desc = "LSP definitions" })
+vim.keymap.set("n", "gD", function() Snacks.picker.lsp_declarations() end, { desc = "LSP declarations" })
+vim.keymap.set("n", "gr", function() Snacks.picker.lsp_references() end, { desc = "LSP references" })
+vim.keymap.set("n", "gi", function() Snacks.picker.lsp_implementations() end, { desc = "LSP implementations" })
+vim.keymap.set("n", "gs", function() Snacks.picker.lsp_symbols() end, { desc = "LSP symbols" })
 vim.keymap.set("n", "gca", vim.lsp.buf.code_action, { desc = "Code actions" })
+-- stylua: ignore end
 
 -- Close the last window if it's the explorer or a floating window
 vim.api.nvim_create_autocmd("QuitPre", {

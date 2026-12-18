@@ -23,14 +23,11 @@ require("conform").setup {
     formatters = {
         stylua = {
             prepend_args = {
-                "--indent-type",
-                "Spaces",
-
-                "--indent-width",
-                "4",
-
-                "--call-parentheses",
-                "None",
+                -- stylua: ignore start
+                "--indent-type", "Spaces",
+                "--indent-width", "4",
+                "--call-parentheses", "None",
+                -- stylua: ignore end
             },
         },
     },

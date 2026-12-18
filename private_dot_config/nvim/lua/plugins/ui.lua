@@ -98,7 +98,7 @@ require("cokeline").setup {
 }
 
 vim.keymap.set("n", "<Tab>", "<Plug>(cokeline-focus-next)", { desc = "Next buffer" })
-vim.keymap.set("n", "<S-Tab>", "<Plug>(cokeline-focus-prev)", { desc = "Previous buffer" })
+vim.keymap.set("n", "<S-Tab>", "<Plug>(cokeline-focus-prev)", { desc = "Prev buffer" })
 vim.keymap.set("n", "<leader>n", "<Plug>(cokeline-switch-next)", { desc = "Move buffer right" })
 vim.keymap.set("n", "<leader>p", "<Plug>(cokeline-switch-prev)", { desc = "Move buffer left" })
 
