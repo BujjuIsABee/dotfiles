@@ -1,4 +1,4 @@
--- Blink
+-- Completion
 vim.pack.add {
     gh "saghen/blink.cmp",
     gh "saghen/blink.lib",
@@ -8,7 +8,7 @@ local cmp = require "blink.cmp"
 cmp.build():pwait()
 cmp.setup()
 
--- Conform
+-- Formatters
 vim.pack.add { gh "stevearc/conform.nvim" }
 
 require("conform").setup {
@@ -33,49 +33,25 @@ require("conform").setup {
     },
 }
 
--- Mason
-vim.pack.add { gh "mason-org/mason.nvim" }
+-- Parsers
+vim.pack.add { gh "nvim-treesitter/nvim-treesitter" }
+
+require("nvim-treesitter").install { "rust" }
+
+-- =============================================================================
+-- Language servers
+-- =============================================================================
+
+vim.pack.add {
+    gh "mason-org/mason.nvim",
+    gh "neovim/nvim-lspconfig",
+}
 
 require("mason").setup {
     ui = {
         border = "rounded",
     },
 }
-
--- Tiny Inline Diagnostic
-vim.pack.add { gh "rachartier/tiny-inline-diagnostic.nvim" }
-
-require("tiny-inline-diagnostic").setup {
-    preset = "powerline",
-}
-
-vim.diagnostic.config {
-    virtual_text = false,
-    signs = {
-        text = {
-            [vim.diagnostic.severity.ERROR] = "●",
-            [vim.diagnostic.severity.WARN] = "●",
-            [vim.diagnostic.severity.INFO] = "●",
-            [vim.diagnostic.severity.HINT] = "●",
-        },
-    },
-}
-
--- Trouble
-vim.pack.add { gh "folke/trouble.nvim" }
-
-require("trouble").setup {
-    auto_close = true,
-}
-
-vim.keymap.set("n", "<leader>d", "<cmd>Trouble diagnostics toggle<cr>", { desc = "Toggle trouble" })
-
--- Language servers --
-
-vim.pack.add { gh "neovim/nvim-lspconfig" }
-
--- Kotlin
-vim.lsp.enable "kotlin_lsp"
 
 -- Lua
 vim.lsp.enable "lua_ls"

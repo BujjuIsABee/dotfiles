@@ -1,7 +1,7 @@
--- UI
+-- Appearance
 vim.opt.number = true
 vim.opt.relativenumber = true
-vim.opt.fillchars = { eob = " " }
+vim.opt.fillchars = { eob = " ", fold = " ", foldopen = "◂", foldclose = "▸", foldinner = " ", foldsep = " " }
 vim.opt.listchars = { tab = "»»", space = "⋅", trail = "•", eol = "⮐" }
 vim.opt.laststatus = 3
 
@@ -11,7 +11,15 @@ vim.opt.tabstop = 4
 vim.opt.shiftwidth = 4
 vim.opt.softtabstop = 4
 
--- Keybinds
+-- Folds
+vim.o.foldenable = true
+vim.o.foldmethod = "expr"
+vim.o.foldexpr = "v:lua.vim.treesitter.foldexpr()"
+vim.o.foldtext = ""
+vim.o.foldlevelstart = 99
+vim.o.foldcolumn = "1"
+
+-- Keymap
 vim.g.mapleader = " "
 vim.g.maplocalleader = " "
 vim.keymap.set("n", "<leader>sn", "<cmd>set relativenumber!<cr>", { desc = "Toggle relative line numbers" })

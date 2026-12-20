@@ -6,6 +6,7 @@ _G.gh = function(repo)
 end
 
 require "options"
+require "plugins.diagnostic"
 require "plugins.lsp"
 require "plugins.snacks"
 require "plugins.ui"

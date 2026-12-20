@@ -200,7 +200,7 @@ vim.pack.add { gh "lewis6991/gitsigns.nvim" }
 
 require("gitsigns").setup()
 
--- which-key
+-- WhichKey
 vim.pack.add { gh "folke/which-key.nvim" }
 
 require("which-key").setup {
