@@ -1,5 +1,13 @@
-if status is-interactive
-    fastfetch
+# Commands
+alias l "ls -la --group-directories-first"
+
+function y
+    set tmp (mktemp -t "yazi-cwd.XXXXXX")
+    command yazi $argv --cwd-file="$tmp"
+    if read -z cwd < "$tmp"; and [ "$cwd" != "$PWD" ]; and test -d "$cwd"
+        builtin cd -- "$cwd"
+    end
+    command rm -f -- "$tmp"
 end
 
 # Keybinds
@@ -8,8 +16,10 @@ function fish_user_key_bindings
     bind --mode insert \cy accept-autosuggestion
 end
 
-# Disable greeting
-set fish_greeting
+# Greeting
+function fish_greeting
+    fastfetch
+end
 
-# Starship prompt
+# Prompt
 starship init fish | source
