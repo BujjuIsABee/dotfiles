@@ -14,13 +14,13 @@
             "separator": "red"
         },
         "constants": [
-            "──────────────────────────────────────────────────────────────────────",
-            "│\u001b[70C│\u001b[70D"
+            "────────────────────────────────────────────────────────────────────────",
+            "│\u001b[72C│\u001b[72D"
         ]
     },
     "modules": [
         {
-            "format": "{#1}{#keys}╭{$1}╮\u001b[71D {user-name-colored}{at-symbol-colored}{host-name-colored} ",
+            "format": "{#1}{#keys}╭{$1}╮\u001b[73D {user-name-colored}{at-symbol-colored}{host-name-colored} ",
             "type": "title"
         },
         {
