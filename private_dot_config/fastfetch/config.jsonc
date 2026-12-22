@@ -28,33 +28,33 @@
             "type": "kernel"
         },
         {
-            "key": "{$2}{#33}{icon} distro   ",
+            "key": "{$2}{#32}{icon} distro   ",
             "type": "os"
         },
         {
-            "key": "{$2}{#34}󰇄 wm       ",
+            "key": "{$2}{#33}󰇄 wm       ",
             "type": "wm"
         },
         {
-            "key": "{$2}{#35} term     ",
+            "key": "{$2}{#34} term     ",
             "type": "terminal"
         },
         {
-            "key": "{$2}{#36} shell    ",
+            "key": "{$2}{#35} shell    ",
             "type": "shell"
         },
         {
-            "key": "{$2}{#32}󰅐 uptime   ",
+            "key": "{$2}{#36}󰅐 uptime   ",
             "type": "uptime"
         },
         {
-            "key": "{$2}{#35}󰍛 cpu      ",
+            "key": "{$2}{#31}󰍛 cpu      ",
             "type": "cpu",
             "showPeCoreCount": true,
             "temp": true
         },
         {
-            "key": "{$2}{#34}󰍛 gpu      ",
+            "key": "{$2}{#32}󰍛 gpu      ",
             "type": "gpu"
         },
         {
@@ -63,7 +63,7 @@
             "folders": "/"
         },
         {
-            "key": "{$2}{#32} memory   ",
+            "key": "{$2}{#34} memory   ",
             "type": "memory"
         },
         {

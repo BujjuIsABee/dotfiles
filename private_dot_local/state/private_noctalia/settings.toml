@@ -1,0 +1,157 @@
+config_version = 20
+
+[backdrop]
+enabled = true
+
+[bar.default]
+end = [ "tray", "privacy", "notifications", "clipboard", "network", "volume", "session" ]
+margin_ends = 0
+radius = 0
+start = [ "workspaces" ]
+
+[control_center]
+hidden_tabs = [ "monitor", "power", "bluetooth", "screen-time" ]
+
+    [[control_center.shortcuts]]
+    type = "wifi"
+
+    [[control_center.shortcuts]]
+    type = "caffeine"
+
+    [[control_center.shortcuts]]
+    type = "nightlight"
+
+    [[control_center.shortcuts]]
+    type = "notification"
+
+    [[control_center.shortcuts]]
+    type = "clipboard"
+
+    [[control_center.shortcuts]]
+    type = "wallpaper"
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = true
+    timeout = 900.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 660.0
+
+[lockscreen]
+grace_period_seconds = 15
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 128.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = false
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = false
+        show_weather = false
+
+[notification]
+border = false
+
+[osd]
+border = false
+
+[shell]
+avatar_path = "/home/bee/Pictures/Avatar.png"
+button_borders = false
+card_borders = false
+input_borders = false
+niri_overview_type_to_launch_enabled = true
+polkit_agent = true
+popup_borders = false
+show_close_buttons = false
+time_format = "{:%-I:%M %p}"
+
+    [shell.greeter_sync]
+    auto_sync = true
+
+    [shell.launcher]
+    app_grid = true
+    categories = false
+    layout = "simple"
+    show_app_origin_indicator = false
+    track_usage = false
+
+    [shell.panel]
+    borders = false
+
+[theme]
+community_palette = "Catppuccin Mocha Mauve-Lavender"
+source = "community"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "gtk3", "gtk4", "ghostty", "kcolorscheme", "niri", "qt" ]
+    community_ids = [ "lazygit" ]
+
+[wallpaper.default]
+path = "/home/bee/Pictures/Wallpaper.png"
+
+[wallpaper.last]
+path = "/home/bee/Pictures/Wallpaper.png"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/bee/Pictures/Wallpaper.png"
+
+[weather]
+unit = "imperial"
+
+[widget.clock]
+format = "{:%-I:%M %p}"
+
+[widget.network]
+show_label = false
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.tray]
+drawer = true
+hidden = [ "Wooting-bg-service" ]
+
+[widget.volume]
+show_label = false
