@@ -10,7 +10,7 @@ radius = 0
 start = [ "workspaces" ]
 
 [control_center]
-hidden_tabs = [ "monitor", "power", "bluetooth", "screen-time" ]
+hidden_tabs = [ "monitor", "power", "bluetooth", "weather", "screen-time" ]
 
     [[control_center.shortcuts]]
     type = "wifi"
