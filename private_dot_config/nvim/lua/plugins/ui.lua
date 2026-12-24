@@ -13,9 +13,8 @@ require("catppuccin").setup {
     },
     custom_highlights = function(colors)
         return {
-            LineNr = { fg = colors.blue },
-            LineNrAbove = { fg = colors.overlay1 },
-            LineNrBelow = { fg = colors.overlay1 },
+            LineNr = { fg = colors.overlay1 },
+            CursorLineNr = { fg = colors.blue },
             SnacksIndent = { fg = colors.overlay0 },
             SnacksIndentScope = { fg = colors.blue },
             Whitespace = { fg = colors.surface2 },

@@ -1,4 +1,4 @@
--- Completion
+-- Blink
 vim.pack.add {
     gh "saghen/blink.cmp",
     gh "saghen/blink.lib",
@@ -8,7 +8,7 @@ local cmp = require "blink.cmp"
 cmp.build():pwait()
 cmp.setup()
 
--- Formatters
+-- Conform
 vim.pack.add { gh "stevearc/conform.nvim" }
 
 require("conform").setup {
@@ -33,7 +33,7 @@ require("conform").setup {
     },
 }
 
--- Parsers
+-- TreeSitter
 vim.pack.add { gh "nvim-treesitter/nvim-treesitter" }
 
 require("nvim-treesitter").install { "rust" }
