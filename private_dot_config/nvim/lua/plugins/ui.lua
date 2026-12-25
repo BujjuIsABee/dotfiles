@@ -129,6 +129,19 @@ require("lualine").setup {
                 separator = { left = "", right = "" },
             },
         },
+        lualine_b = {
+            "branch",
+            "diff",
+            {
+                "diagnostics",
+                symbols = {
+                    error = " ",
+                    warn = " ",
+                    info = " ",
+                    hint = " ",
+                },
+            },
+        },
         lualine_c = {
             "filename",
         },

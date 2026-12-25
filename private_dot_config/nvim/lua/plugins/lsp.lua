@@ -33,6 +33,15 @@ require("conform").setup {
     },
 }
 
+-- Mason
+vim.pack.add { gh "mason-org/mason.nvim" }
+
+require("mason").setup {
+    ui = {
+        border = "rounded",
+    },
+}
+
 -- TreeSitter
 vim.pack.add { gh "nvim-treesitter/nvim-treesitter" }
 
@@ -42,16 +51,7 @@ require("nvim-treesitter").install { "rust" }
 -- Language servers
 -- =============================================================================
 
-vim.pack.add {
-    gh "mason-org/mason.nvim",
-    gh "neovim/nvim-lspconfig",
-}
-
-require("mason").setup {
-    ui = {
-        border = "rounded",
-    },
-}
+vim.pack.add { gh "neovim/nvim-lspconfig" }
 
 -- Lua
 vim.lsp.enable "lua_ls"
