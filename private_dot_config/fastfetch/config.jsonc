@@ -14,56 +14,56 @@
             "separator": "red"
         },
         "constants": [
-            "───────────────────────────────────────────────────────────────────────",
-            "│\u001b[71C│\u001b[71D"
+            "────────────────────────────────────────────────────────────────────────",
+            "│\u001b[72C│\u001b[72D"
         ]
     },
     "modules": [
         {
-            "format": "{#1}{#keys}╭{$1}╮\u001b[72D {user-name-colored}{at-symbol-colored}{host-name-colored} ",
+            "format": "{#1}{#keys}╭{$1}╮\u001b[73D {user-name-colored}{at-symbol-colored}{host-name-colored} ",
             "type": "title"
         },
         {
-            "key": "{$2}{#31} kernel   ",
+            "key": "{$2}{#31} kernel  ",
             "type": "kernel"
         },
         {
-            "key": "{$2}{#32}{icon} distro   ",
-            "type": "os"
-        },
-        {
-            "key": "{$2}{#33}󰇄 wm       ",
-            "type": "wm"
-        },
-        {
-            "key": "{$2}{#34} term     ",
-            "type": "terminal"
-        },
-        {
-            "key": "{$2}{#35} shell    ",
-            "type": "shell"
-        },
-        {
-            "key": "{$2}{#36}󰅐 uptime   ",
+            "key": "{$2}{#32}󰅐 uptime  ",
             "type": "uptime"
         },
         {
-            "key": "{$2}{#31}󰍛 cpu      ",
+            "key": "{$2}{#33}{icon} distro  ",
+            "type": "os"
+        },
+        {
+            "key": "{$2}{#34}󰇄 wm      ",
+            "type": "wm"
+        },
+        {
+            "key": "{$2}{#35} term    ",
+            "type": "terminal"
+        },
+        {
+            "key": "{$2}{#36} shell   ",
+            "type": "shell"
+        },
+        {
+            "key": "{$2}{#31}󰍛 cpu     ",
             "type": "cpu",
             "showPeCoreCount": true,
             "temp": true
         },
         {
-            "key": "{$2}{#32}󰍛 gpu      ",
+            "key": "{$2}{#32}󰍛 gpu     ",
             "type": "gpu"
         },
         {
-            "key": "{$2}{#33}󰉉 disk     ",
+            "key": "{$2}{#33}󰉉 disk    ",
             "type": "disk",
             "folders": "/"
         },
         {
-            "key": "{$2}{#34} memory   ",
+            "key": "{$2}{#34} memory  ",
             "type": "memory"
         },
         {
@@ -71,7 +71,7 @@
             "type": "custom"
         },
         {
-            "key": "{$2}{#39} colors   ",
+            "key": "{$2}{#39} colors  ",
             "type": "colors",
             "symbol": "circle"
         },
