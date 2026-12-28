@@ -159,7 +159,7 @@ show_label = false
 
 [widget.workspaces]
 change_color_on_hover = false
-empty_color = "secondary_container"
-occupied_color = "secondary_container"
+empty_color = "primary_container"
+occupied_color = "primary_container"
 show_labels = false
 show_tooltip = false

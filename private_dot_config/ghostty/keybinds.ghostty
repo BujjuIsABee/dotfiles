@@ -1,4 +1,3 @@
-# Custom
 keybind = ctrl+s>s=new_split:down
 keybind = ctrl+s>v=new_split:right
 keybind = ctrl+s>c=close_surface
@@ -44,3 +43,5 @@ keybind = ctrl+insert=unbind
 keybind = ctrl+page_down=unbind
 keybind = ctrl+page_up=unbind
 keybind = shift+insert=unbind
+keybind = copy=unbind
+keybind = paste=unbind
