@@ -7,8 +7,6 @@ enabled = true
 end = [ "tray", "privacy", "notifications", "clipboard", "network", "volume", "session" ]
 margin_ends = 0
 radius = 0
-radius_bottom_left = 12
-radius_bottom_right = 12
 start = [ "workspaces" ]
 
 [control_center]
