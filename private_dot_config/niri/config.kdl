@@ -93,12 +93,12 @@ layer-rule {
 // =============================================================================
 
 binds {
-    Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
-    Mod+T { spawn "ghostty"; }
-    Mod+Y { spawn "ghostty" "-e" "yazi"; }
-    Mod+N { spawn "nautilus" "--new-window"; }
-    Mod+B { spawn "librewolf"; }
-    Ctrl+Alt+Delete { spawn "ghostty" "-e"  "btop"; }
+    Mod+Space repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+T     repeat=false { spawn "ghostty"; }
+    Mod+Y     repeat=false { spawn "ghostty" "-e" "yazi"; }
+    Mod+N     repeat=false { spawn "nautilus" "--new-window"; }
+    Mod+B     repeat=false { spawn "librewolf"; }
+    Mod+S     repeat=false { spawn "ghostty" "-e"  "btop"; }
 
     Mod {
         release { toggle-overview; }
@@ -126,8 +126,9 @@ binds {
     Mod+Ctrl+L     { move-column-right; }
 
     Mod+F { maximize-column; }
-    Mod+M { maximize-window-to-edges; }
     Mod+Shift+F { fullscreen-window; }
+
+    Mod+M { maximize-window-to-edges; }
     Mod+Ctrl+F { expand-column-to-available-width; }
 
     Mod+C { center-column; }
@@ -168,6 +169,7 @@ binds {
     Mod+7 { focus-workspace 7; }
     Mod+8 { focus-workspace 8; }
     Mod+9 { focus-workspace 9; }
+
     Mod+Ctrl+1 { move-column-to-workspace 1; }
     Mod+Ctrl+2 { move-column-to-workspace 2; }
     Mod+Ctrl+3 { move-column-to-workspace 3; }
@@ -178,15 +180,19 @@ binds {
     Mod+Ctrl+8 { move-column-to-workspace 8; }
     Mod+Ctrl+9 { move-column-to-workspace 9; }
 
-    Print      { spawn-sh "noctalia msg screenshot-region"; }
+    Print { spawn-sh "noctalia msg screenshot-region"; }
     Ctrl+Print { spawn-sh "noctalia msg screenshot-fullscreen"; }
-    Alt+Print  { spawn-sh "noctalia msg screenshot-window"; }
+    Alt+Print { spawn-sh "noctalia msg screenshot-window"; }
 
-    XF86AudioRaiseVolume allow-when-locked=true  { spawn-sh "noctalia msg volume-up"; }
-    XF86AudioLowerVolume allow-when-locked=true  { spawn-sh "noctalia msg volume-down"; }
-    XF86AudioMute allow-when-locked=true         { spawn-sh "noctalia msg volume-mute"; }
-    XF86MonBrightnessUp allow-when-locked=true   { spawn-sh "noctalia msg brightness-up"; }
+    XF86AudioRaiseVolume  allow-when-locked=true { spawn-sh "noctalia msg volume-up"; }
+    XF86AudioLowerVolume  allow-when-locked=true { spawn-sh "noctalia msg volume-down"; }
+    XF86AudioMute         allow-when-locked=true { spawn-sh "noctalia msg volume-mute"; }
+    XF86MonBrightnessUp   allow-when-locked=true { spawn-sh "noctalia msg brightness-up"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn-sh "noctalia msg brightness-down"; }
+
+    Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
+
+    Ctrl+Alt+Delete { quit; }
 }
 
 include "noctalia.kdl"
