@@ -1,6 +1,4 @@
-// =============================================================================
 // Input
-// =============================================================================
 
 input {
     keyboard {
@@ -15,9 +13,7 @@ cursor {
     hide-when-typing
 }
 
-// =============================================================================
 // Layout
-// =============================================================================
 
 layout {
     background-color "transparent"
@@ -57,9 +53,7 @@ hotkey-overlay {
     skip-at-startup
 }
 
-// =============================================================================
 // Rules
-// =============================================================================
 
 window-rule {
     geometry-corner-radius 12
@@ -88,9 +82,7 @@ layer-rule {
     place-within-backdrop true
 }
 
-// =============================================================================
 // Keybinds
-// =============================================================================
 
 binds {
     Mod+Space repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
@@ -191,8 +183,6 @@ binds {
     XF86MonBrightnessDown allow-when-locked=true { spawn-sh "noctalia msg brightness-down"; }
 
     Mod+Escape allow-inhibiting=false { toggle-keyboard-shortcuts-inhibit; }
-
-    Ctrl+Alt+Delete { quit; }
 }
 
 include "noctalia.kdl"
