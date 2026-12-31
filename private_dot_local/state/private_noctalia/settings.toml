@@ -51,6 +51,7 @@ behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
 
 [lockscreen]
 grace_period_seconds = 15
+transition = [ "crt", "fade", "melt", "pixel", "zoom" ]
 
 [lockscreen_widgets]
 enabled = true
