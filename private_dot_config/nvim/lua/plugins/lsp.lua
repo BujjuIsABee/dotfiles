@@ -45,13 +45,16 @@ require("mason").setup {
 -- TreeSitter
 vim.pack.add { gh "nvim-treesitter/nvim-treesitter" }
 
-require("nvim-treesitter").install { "rust" }
+require("nvim-treesitter").install { "c", "lua", "rust" }
 
 -- =============================================================================
 -- Language servers
 -- =============================================================================
 
 vim.pack.add { gh "neovim/nvim-lspconfig" }
+
+-- C
+vim.lsp.enable "clangd"
 
 -- Lua
 vim.lsp.enable "lua_ls"

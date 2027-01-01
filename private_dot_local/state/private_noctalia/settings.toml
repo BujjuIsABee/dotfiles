@@ -159,7 +159,6 @@ show_label = false
 [widget.workspaces]
 change_color_on_hover = false
 empty_color = "secondary_container"
-inactive_pill_size = 1.25
 occupied_color = "secondary_container"
 show_labels = false
 show_tooltip = false
