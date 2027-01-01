@@ -85,17 +85,17 @@ layer-rule {
 // Keybinds
 
 binds {
-    Mod+Space repeat=false { spawn-sh "noctalia msg panel-toggle launcher"; }
-    Mod+T     repeat=false { spawn "ghostty"; }
-    Mod+Y     repeat=false { spawn "ghostty" "-e" "yazi"; }
-    Mod+N     repeat=false { spawn "nautilus" "--new-window"; }
-    Mod+B     repeat=false { spawn "librewolf"; }
-    Mod+S     repeat=false { spawn "ghostty" "-e"  "btop"; }
+    Mod+T repeat=false { spawn "ghostty"; }
+    Mod+Y repeat=false { spawn "ghostty" "-e" "yazi"; }
+    Mod+N repeat=false { spawn "nautilus" "--new-window"; }
+    Mod+B repeat=false { spawn "librewolf"; }
+    Mod+S repeat=false { spawn "ghostty" "-e"  "btop"; }
 
     Mod {
-        release { toggle-overview; }
+        release { spawn-sh "noctalia msg panel-toggle launcher"; }
     }
 
+    Mod+O repeat=false { toggle-overview; }
     Mod+Q repeat=false { close-window; }
     Alt+F4 repeat=false { close-window; }
 
